@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <rules fileProviderAuthority="com.hermes.monitor.fileprovider"
+           android:backupDirectory="backups"
+           android:fullBackupOnly="true"
+           android:fullBackupSize="100"
+           android:includeCode="true"
+           android:includeFiles="true"
+           android:restoreAnyVersion="true"
+           android:versionCode="1"
+           tools:ignore="ExtraText">
+        <include domain="sharedpref" path="." />
+        <include domain="database" path="." />
+        <include domain="file" path="." />
+    </rules>
+</resources>
